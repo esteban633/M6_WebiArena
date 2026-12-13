@@ -7,7 +7,7 @@ import { existeDron } from "./drones";
 // Tipo que describe un vuelo
 export type Vuelo = {
   id: number;
-  dron: string; // slug del dron
+  dron: string; //slug del dron
   lugar: string;
   minutos: number;
 };
@@ -28,9 +28,9 @@ export function guardarVuelo(datos: { dron: string; lugar: string; minutos: numb
 }
 
 // Valida los datos de un vuelo.
-// Es una función pura (sin React ni servidor) para poder probarla con Vitest (tema 7).
+// Es una función pura para poder probarla con Vitest
 // Devuelve un texto con el error, o null si todo está bien.
-// Los campos son "unknown" porque vienen del exterior (el body de la petición)
+// Los campos son "unknown" porque vienen del exterior 
 // y no sabemos qué tipo tienen hasta comprobarlo.
 export function validarVuelo(
   datos: { dron?: unknown; lugar?: unknown; minutos?: unknown } | null
