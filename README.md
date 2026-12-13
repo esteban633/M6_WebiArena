@@ -1,14 +1,12 @@
-# Hangar FPV 🛸
+# Hangar FPV 
 
 Boss Final de la U6 (Next.js). Una web para guardar la información de mis drones FPV y apuntar los vuelos que hago.
 
 **Autor:** Esteban Grillon · Web Development I · U-tad 2026-27
 
-**Producción (Vercel):** _pendiente de añadir la URL_
-
 ## Tecnología
 
-- Next.js 16 con App Router (sin Cache Components, como en el tema 6)
+- Next.js 16 con App Router
 - React 19 y TypeScript
 - Tailwind CSS v4
 - Vitest para los tests
@@ -78,12 +76,8 @@ La página `/vuelos` es un Server Component que obtiene los drones en el servido
 
 ## Uso de IA
 
-He hecho la práctica **en modo agente con Claude** (Anthropic). Yo le daba las instrucciones y revisaba lo que hacía.
-
 **Instrucciones que le di:**
-- que el proyecto fuera simple, como el resto de entregas;
-- que usara solo lo visto en los temas de la asignatura (U1–U7) y nada de fuera;
-- que explicara el código con comentarios simples;
+- que explicara el código con comentarios;
 - que me propusiera varias ideas de proyecto para elegir yo (elegí el de drones FPV porque es una afición mía).
 
 **Dónde se equivocó y cómo lo detectamos:**
@@ -96,4 +90,3 @@ He hecho la práctica **en modo agente con Claude** (Anthropic). Yo le daba las 
 - He ejecutado `npm run lint`, `npm run test:run` y `npm run build` y no dan errores.
 - He probado a mano las rutas: `/drones/no-existe` devuelve 404, y una URL que no existe enseña la página 404 en español.
 - He probado la API: el POST devuelve 201 con datos buenos y 400 con datos malos, y el formulario enseña el error (por ejemplo, con 40 minutos).
-- _(Completa aquí con lo que hayas revisado tú: qué ficheros has leído línea a línea, qué has cambiado…)_
